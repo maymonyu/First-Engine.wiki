@@ -34,7 +34,7 @@ In total there are 3 different functions, one for each class: Cluster, Rule and 
 
 ## csv Provider
 csv file->array/dictionary of objects <br>
-A class implementing the Data Provider object.
+A class implementing the Data Provider interface.<br>
 The component first reads a csv file and and gets an array of the file's lines, using the node package `csv-reader`.
 Afterwards, it converts an array of parsed lines of the csv file to an array of objects. <br>
 Every object has its own function that will handle the data.<br>
