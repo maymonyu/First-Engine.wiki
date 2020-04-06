@@ -28,7 +28,7 @@ class describing a location and has the same fields as in the csv file: <br>
 
 ## Data Provider
 Implementing functions:  void-> array of objects <br>
-A interface containing a function for every object.<br>
+An interface containing a function for every object.<br>
 Every function is suppose to read the objects and return an array of those objects.<br>
 In total there are 3 different functions, one for each class: Cluster, Rule and Location.
 
