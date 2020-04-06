@@ -1,4 +1,5 @@
-## The Objects
+## The Classes
+Each class will have a constructor and getters and setters for its fields.
 ##### Rule
 Class describing a rule. which basically means it has two strings. A key, and a value.
 Using the key we are mapping the data to its matching rule.
