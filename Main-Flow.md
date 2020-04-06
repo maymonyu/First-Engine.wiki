@@ -1,12 +1,28 @@
-# Summary
+### Cross-Checking
 For each 'tzvir' in our data, we're going to perform a series of actions in order to retrieve a score of some form.
 
-1. Getting all findings inside each polygon of a 'tzvir'
+1. Get all findings inside each polygon of a 'tzvir'.
     * result:
       * if any polygon found: (tzvir, [(finding1, polygon1), (finding2, polygon2) ...] )
       * else: jump to constitution stage
 2. Cross-check the identification property of the 'tzvir' and each finding.
     * result:
-      * on match: (finding1, polygon1, factor = +1)
-      * else: (finding1, polygon1, factor = -1)
+      * on match: (finding, polygon, factor = +1)
+      * else: (finding, polygon, factor = -1)
+3. Cross-check the profession property of the 'tzvir' and each finding.
+    * result:
+      * on match: (finding1, polygon1, factor, contextToProfession = true)
+      * else: (finding1, polygon1, factor, contextToProfession = false)
+
+### Creating Output
+
+4. Create a constitution key.
+    (for example: - "high-high-0_to_1-1-yes")
+5. Get the constitution value for the key.
+6. Add the factor **(?? of which finding ??)** to the outputGeoValue value from the constitution.
+7. Generate output entity.
+    * ['ID', 'hatzvara_quality', 'in_building_quality', 'staying',
+'Identification', 'profession', 'number_of_buildings',
+'geo_buildings_new(polygon with value)', 'geo_buildings_assessment_summary',
+'context_to_profession', 'output_essence_value']
 
