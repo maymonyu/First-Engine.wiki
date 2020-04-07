@@ -3,7 +3,7 @@ For each cluster in our data, we're going to perform a series of actions in orde
 
 1. Get all findings (did you mean Itur?) inside each polygon of a cluster .
     * result:
-      * Find `itur` for each polygon ->  [(itur1 | undefined, polygon1), (itur2 | undefined, polygon2) ...]
+      * Find `itur` for each polygon ->  (cluster, [(itur1 | undefined, polygon1), (itur2 | undefined, polygon2) ...])
         * if all Iturim are `undefined` then move to constitution stage
         * else:
           * Remove polygons which their Itur is `undefined`
