@@ -7,9 +7,6 @@ For each cluster in our data, we're going to perform a series of actions in orde
         * if all Iturim are `undefined` then move to constitution stage
         * else:
           * Remove polygons which their Itur is `undefined`
-      * -----------------------------------------
-      * if any polygon found: (cluster , [(finding1, polygon1), (finding2, polygon2) ...] )
-      * else: jump to constitution stage
 2. Cross-check the identification property of the cluster and each finding.
     * result:
       * on match: (finding, polygon, factor = +1)
