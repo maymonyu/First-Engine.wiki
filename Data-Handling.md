@@ -25,7 +25,7 @@ class describing a location and has the same fields as in the csv file: <br>
 * tabu_owner
 * names
 
-Tasks: * Create Rule class
+* Create Rule class
 * Create Cluster class
 * Create Location class
 
