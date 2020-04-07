@@ -25,12 +25,19 @@ class describing a location and has the same fields as in the csv file: <br>
 * tabu_owner
 * names
 
+Tasks: * Create Rule class
+* Create Cluster class
+* Create Location class
 
 ## Data Provider
 Implementing functions:  void-> array of objects <br>
 An interface containing a function for every object.<br>
 Every function is suppose to read the objects and return an array of those objects.<br>
-In total there are 3 different functions, one for each class: Cluster, Rule and Location.
+In total there are 3 different functions, one for each class: Cluster, Rule and Location.<br>
+
+* Create Rule class
+* Create Cluster class
+* Create Location class
 
 ## csv Provider
 csv file->array/dictionary of objects <br>
