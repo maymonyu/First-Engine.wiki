@@ -1,28 +1,28 @@
 ## Classes
-Each class will have a constructor and getters and setters for its fields.
+Each class will have a constructor.
 ##### Rule
 Class describing a rule. which basically means it has two strings. A key, and a value.
 Using the key we are mapping the data to its matching rule.
 ##### Cluster
 Class describing a cluster and has the same fields as in the csv file: <br>
 * ID
-* hatzvara_quality
-* Identification
+* hatzvaraQuality
+* identification
 * staying	
 * profession
-* number_of_buildings
-* geo_buildings
-* geo_buildings_new
-* geo_buildings_assessment_summary
+* numberOfBuildings
+* geoBuildings
+* geoBuildings_new
+* geoBuildings_assessment_summary
 
 
 ##### Location
 class describing a location and has the same fields as in the csv file: <br>
 * index	
-* Points_x
-* Points_y
+* PointsX
+* PointsY
 * professions	
-* tabu_owner
+* tabuOwner
 * names
 
 ###### TODO
