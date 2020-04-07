@@ -16,7 +16,7 @@ For each cluster in our data, we're going to perform a series of actions in orde
 
 ### Creating Output
 
-4. Create a constitution key.
+4. Create a constitution key. **(?? which finding to use for the contextToProfession value ??)**
     (for example: - "high-high-0_to_1-1-yes")
 5. Get the constitution value for the key.
 6. Add the factor **(?? of which finding ??)** to the outputGeoValue value from the constitution.
