@@ -5,4 +5,4 @@
 - Connect git to rep
 - npm install
 - `npm start` should work (nodemon and typescript) , don't forget autosave
-- 'npm run lint' should activate linter and fix auto
+- `npm run lint` should activate linter and fix auto
