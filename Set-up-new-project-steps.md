@@ -1,0 +1,8 @@
+- Download vscode
+- Donwload nodejs
+- Download gitforWindows
+- Download git kraken
+- Connect git to rep
+- npm install
+- `npm start` should work (nodemon and typescript) , don't forget autosave
+- In every save the linter works and then the code starts running
